@@ -1,0 +1,78 @@
+:root {
+  font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', Arial, sans-serif;
+  color: #102a43;
+  background: #f0f4f8;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  direction: rtl;
+  text-align: right;
+}
+
+.page { min-height: 100vh; padding: 1rem; }
+.center { display: grid; place-items: center; }
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.tree-layout {
+  margin-top: 1rem;
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 1rem;
+}
+
+.tree-canvas {
+  height: 75vh;
+  border-radius: 12px;
+  background: white;
+  border: 1px solid #d9e2ec;
+  overflow: hidden;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #d9e2ec;
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.form {
+  width: min(500px, 92vw);
+  display: grid;
+  gap: 0.6rem;
+}
+
+input, select {
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: 1px solid #bcccdc;
+}
+
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  width: fit-content;
+  background: #0b7285;
+  border: none;
+  color: #fff;
+  padding: 0.55rem 0.95rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn.secondary { background: #486581; }
+.error { color: #d90429; }
+
+@media (max-width: 900px) {
+  .tree-layout {
+    grid-template-columns: 1fr;
+  }
+}
